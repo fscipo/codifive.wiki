@@ -1,0 +1,1 @@
+Ya se ha creado la aplicacion junto con el modelo y controller y vista de formulario de Category
